@@ -11,9 +11,9 @@ const items = [
 		link: "/hermes-repo/02-getting-started",
 	},
 	{
-		title: "团队管理",
-		description: "团队、项目与成员权限配置",
-		link: "/hermes-repo/03-team-management",
+		title: "配置说明",
+		description: "助手接入、调试日志与 LLM 配置",
+		link: "/hermes-repo/config",
 	},
 ];
 </script>

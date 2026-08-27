@@ -4,34 +4,37 @@ layout: home
 
 hero:
   name: "Rico"
-  text: "Rico readme"
-  tagline: My great project tagline
+  text: "技术写作"
+  tagline: AI 编程、前端工程与开源项目
   actions:
     - theme: brand
-      text: Hermes Repo
+      text: 文章
+      link: /articles/AI/
+    - theme: alt
+      text: 课程
+      link: /hello-agent-cli/
+    - theme: alt
+      text: 开源项目
       link: /hermes-repo/01-product-intro
     - theme: alt
-      text: Note
-      link: /notes/json-schema
-    - theme: alt
-      text: ts-enum-next 项目
-      link: /ts-enum-next
-    - theme: brand
-      text: Hello Agent CLI
-      link: /hello-agent-cli
-    - theme: alt
       text: 译文
-      link: /fanyi
-    - theme: brand
-      text: aicode-ratio
-      link: /aicode-ratio
+      link: /fanyi/
 
 features:
-  - title: Super Rico
-    icon: 🚀
-    details: An AI knowledge base platform that utilizes all documents from the current website. With DeepSeek's capabilities, you can obtain more precise and reasoned results.
-
-  - title: ts-enum-next
-    icon: 🎇
-    details: The ultimate solution for next-generation enumeration in TypeScript. Define and use enum in typescript like using enum in java.
+  - title: 文章
+    icon: ✍️
+    details: AI 写码实践、Agent 应用，以及前端工程化相关的独立成文。
+    link: /articles/AI/
+  - title: 课程
+    icon: 📚
+    details: 有目录、按顺序读的系列。目前包括从零打造 Agent CLI，以及 OAuth 2.0 专栏整理。
+    link: /hello-agent-cli/
+  - title: 开源项目
+    icon: 🛠️
+    details: hermes-repo、aicode-ratio、hello-agent-cli、ts-enum-next。
+    link: /hermes-repo/01-product-intro
+  - title: 译文
+    icon: 🌐
+    details: 精选外文的导读与译文。
+    link: /fanyi/
 ---

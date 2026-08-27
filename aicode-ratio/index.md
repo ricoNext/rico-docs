@@ -1,3 +1,5 @@
+# aicode-ratio
+
 <p align="center">一个统计 AI agent 的代码变更与手写代码变更的比率（AI Code Ratio）的命令行工具</p>
 
 **aicode-ratio** 是一个统计某段时间内 AI agent 的代码变更与手写代码变更的比率（AI Code Ratio）的命令行工具：

@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "Rico"
   text: "技术写作"
-  tagline: AI 编程、前端工程与开源项目
+  tagline: AI 编程、前端工程、周刊与开源项目
   actions:
     - theme: brand
       text: 文章
@@ -16,6 +16,9 @@ hero:
     - theme: alt
       text: 开源项目
       link: /hermes-repo/01-product-intro
+    - theme: alt
+      text: 周刊
+      link: /weekly/
     - theme: alt
       text: 译文
       link: /fanyi/
@@ -33,6 +36,10 @@ features:
     icon: 🛠️
     details: hermes-repo、aicode-ratio、hello-agent-cli、ts-enum-next。
     link: /hermes-repo/01-product-intro
+  - title: 周刊
+    icon: 📰
+    details: 定期更新的技术周刊，挑有价值的动态与实践。
+    link: /weekly/
   - title: 译文
     icon: 🌐
     details: 精选外文的导读与译文。
